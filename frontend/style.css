@@ -1,0 +1,38 @@
+body { background: #f4f6fb; }
+
+    .card {
+      border: 0;
+      border-radius: 14px;
+      box-shadow: 0 2px 12px rgba(30, 41, 59, .08);
+    }
+    .card-header {
+      background: #fff;
+      font-weight: 600;
+      border-bottom: 1px solid #eef0f5;
+      border-radius: 14px 14px 0 0 !important;
+    }
+
+    .table-livres { table-layout: fixed; width: 100%; }
+    .table-livres thead th {
+      background: #1e293b;
+      color: #fff;
+      border: 0;
+      font-weight: 500;
+    }
+    .table-livres td { vertical-align: middle; }
+    .table-livres td.texte {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .form-label { font-weight: 500; font-size: .9rem; margin-bottom: .25rem; }
+
+    #alerte {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 2000;
+      min-width: 280px;
+      max-width: 420px;
+    }
